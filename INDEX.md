@@ -7,5 +7,6 @@
 - `preferences.md` 好み・ルール
 - `projects/` 継続プロジェクト
 - `archive/` 旧Vault等のアーカイブ
+- `vault/Muse参照用/` 旧Obsidian Vault「Muse参照用」から2027-01-01に移行済み（6ファイル）
 
 運用: 保存成功を確認してから「覚えた」と言う。保存失敗は通知して再試行する。
